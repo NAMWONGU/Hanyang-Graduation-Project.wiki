@@ -6,6 +6,8 @@
 ### 3. @Controller가 붙은 클래스 역시 ComponentScan의 대상이 되며 해당 클래스를 빈으로 등록시키고 이후 해당 빈에 들어있는 @RequestMapping 이 붙어있는 메소드들을 처리해줍니다.
 ## 2. 서블릿 컨테이너에서 스프링 컨테이너로 넘어가서 init이 되는 구조.
 기존 리퀘스트를 받는 방법은 서블릿이 리퀘스트를 받는 방법과 동일하다. 그러나 스프링 Framework는 서블릿 컨테이너에서 스프링 컨테이너로 리퀘스트를 넘겨주면서부터, 즉 web.xml에서 부터 Spring 프레임워크로 분기된다.
+### 0. 분석에 사용한 Spring mvc module을 사용한 sample 예제
+![](https://raw.githubusercontent.com/NAMWONGU/Hanyang-Graduation-Project/master/image/a9.png)
 ### 1. web.xml
 ```
 <servlet>
